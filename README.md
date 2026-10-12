@@ -1,10 +1,10 @@
-# 🪶 Hi, I'm Pierre!
+# Hi, I'm Pierre!
 
 I am a passionate student at **UNSW** and the foundational **Software Developer for Bright Learning Lab**. I love taking the theoretical knowledge I acquire from university and online resources and using it to create practical projects that help learners and educators, such as education platforms, developer tools, and open-source contributions.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 Below are the languages, frameworks, and databases I work with:
 
@@ -22,7 +22,7 @@ Below are the languages, frameworks, and databases I work with:
 
 ---
 
-### 📊 GitHub Metrics & Activity
+### GitHub Metrics & Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Nguyen-PIE&show_icons=true&theme=tokyonight&count_private=true" alt="Pierre's GitHub Stats" height="180" />
@@ -42,6 +42,6 @@ Let's chat about software engineering, education platforms, open-source collabor
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pierre-nguyen-040631l/)
 
-Thank you for visiting! ✌️
+Thank you for visiting!
 
-Joke of the day: Why do programmers prefer dark mode? Because light attracts bugs. 🐛
+Joke of the day: Why do programmers prefer dark mode? Because light attracts bugs...
