@@ -44,4 +44,4 @@ Let's chat about software engineering, education platforms, open-source collabor
 
 Thank you for visiting!
 
-Joke of the day: Why do programmers prefer dark mode? Because light attracts bugs...
+Quote of the month: "Ready is not a feeling. It's a decision"
